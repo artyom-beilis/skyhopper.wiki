@@ -23,28 +23,25 @@ Known to work:
     > works nicely, very precise
 
 
-Reported Issues:
+Some Accuracy Problems:
+
+-   Galaxy A50, Android 10, by davelpg, CN
+
+    > Was able to align with Castor, then tried to hop to M44 (not too far away).  When in Skyhopper's cross hairs, it was NOT in the EP.  Had to nudge the scope a bit and there it was.  I then moved back to Castor using Skyhopper display and again, in the crosshairs, wasn't in the EP.  Another nudge got it there. 
+
+
+Didn't work:
 
 -   Galaxy S9, S7, by bthrel, CN
 
     > Aligned on Sirius, tried to hop to Beta Orionis multiple times, never could seem to get close,
     > Also tested a Galaxy S7 on the refractor, better than my S9, but still not very reliable. 
 
--   Galaxy A50, Android 10, by davelpg, CN
-
-    > Was able to align with Castor, then tried to hop to M44 (not too far away).  When in Skyhopper's cross hairs, it was NOT in the EP.  Had to nudge the scope a bit and there it was.  I then moved back to Castor using Skyhopper display and again, in the crosshairs, wasn't in the EP.  Another nudge got it there. 
-
--   Samsung S5 - Android 6 by KT Gramps, CN
--   Motorola G6 - Android 9 by KT Gramps, CN
--   One Plus 8 Pro - Android 11 by KT Gramps, CN
--   Google Pixel 4a 5G - Android 11 by KT Gramps, CN
+-   By KT Gramps, CN: Samsung S5 - Android 6, Motorola G6 - Android 9, One Plus 8 Pro - Android 11, Google Pixel 4a 5G - Android 11
 
     > I've tried using Starhopper on 4 different Android phones all with the same result.  Alitude is somewhat out and azimuth is way out. In fact the azimuth movement is telling me to go about 2x as far as it should.
 
 
-
-
- 
 
 
 
