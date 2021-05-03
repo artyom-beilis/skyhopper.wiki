@@ -22,6 +22,10 @@ Known to work:
 
     > works nicely, very precise
 
+-   Samsung S8, by Zreticuli, DFFI 
+
+    > works perfectly for me 
+
 
 Some Accuracy Problems:
 
@@ -50,3 +54,4 @@ References:
 
 - CN: <https://www.cloudynights.com/index>
 - FAGN: <https://forum.astro-group.net/>
+- DFFI: <https://dobsoniani.forumfree.it/>
