@@ -41,7 +41,12 @@ Didn't work:
     > Aligned on Sirius, tried to hop to Beta Orionis multiple times, never could seem to get close,
     > Also tested a Galaxy S7 on the refractor, better than my S9, but still not very reliable. 
 
--   By KT Gramps, CN: Samsung S5 - Android 6, Motorola G6 - Android 9, One Plus 8 Pro - Android 11, Google Pixel 4a 5G - Android 11
+-   By KT Gramps, CN:
+
+    - Samsung S5 - Android 6
+    - Motorola G6 - Android 9
+    - One Plus 8 Pro - Android 11
+    - Google Pixel 4a 5G - Android 11
 
     > I've tried using Starhopper on 4 different Android phones all with the same result.  Alitude is somewhat out and azimuth is way out. In fact the azimuth movement is telling me to go about 2x as far as it should.
 
