@@ -50,8 +50,9 @@ Didn't work:
 
     > I've tried using Starhopper on 4 different Android phones all with the same result.  Alitude is somewhat out and azimuth is way out. In fact the azimuth movement is telling me to go about 2x as far as it should.
 
+-   Lumia 830, Windows Phone, robixxx1, Bugtracker:
 
-
+    > for example if I turn 90° to the right, on the display the azimuth change only 10°
 
 
 
