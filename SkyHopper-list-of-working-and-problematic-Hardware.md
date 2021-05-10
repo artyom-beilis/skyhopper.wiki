@@ -22,7 +22,9 @@ Known to work:
 
     > works nicely, very precise
 
--   Samsung S8, by Zreticuli, DFFI 
+-   Samsung S8, by Zreticuli, DFFI, by dbrb, CNN
+
+    by Zreticuli
 
     > works perfectly for me 
 
