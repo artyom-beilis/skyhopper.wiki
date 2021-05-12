@@ -28,13 +28,10 @@ Known to work:
 
     > works perfectly for me 
 
-
-Some Accuracy Problems:
-
 -   Galaxy A50, Android 10, by davelpg, CN
 
-    > Was able to align with Castor, then tried to hop to M44 (not too far away).  When in Skyhopper's cross hairs, it was NOT in the EP.  Had to nudge the scope a bit and there it was.  I then moved back to Castor using Skyhopper display and again, in the crosshairs, wasn't in the EP.  Another nudge got it there. 
-
+    > 1.86 degree TFOV. Aligned with Arcturus, then (several times) hopped to: Mizar, Vega, Regulus
+    > All found in the eyepiece, not centered, but close. 
 
 Didn't work:
 
