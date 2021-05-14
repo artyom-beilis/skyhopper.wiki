@@ -18,11 +18,13 @@ Known to work:
 
     > works very nicely, not bulls eye but close enough
 
--   Galaxy s10e, by Michael V,  FAGN
+-   Galaxy s10e, by Michael V,  FAGN, by zerogee CN
 
-    > works nicely, very precise
+    > @Michael works nicely, very precise
 
--   Samsung S8, by Zreticuli, DFFI, by dbrb, CNN
+    > @zerogee  Really streamlines the star hopping. 
+
+-   Samsung S8, by Zreticuli, DFFI, by dbrb, CN
 
     by Zreticuli
 
