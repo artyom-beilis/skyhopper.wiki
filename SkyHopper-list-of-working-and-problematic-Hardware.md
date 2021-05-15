@@ -35,6 +35,8 @@ Known to work:
     > 1.86 degree TFOV. Aligned with Arcturus, then (several times) hopped to: Mizar, Vega, Regulus
     > All found in the eyepiece, not centered, but close. 
 
+-   Galaxy A71, private report
+
 Didn't work:
 
 -   Galaxy S9, S7, by bthrel, CN
