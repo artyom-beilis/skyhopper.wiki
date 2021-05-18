@@ -4,20 +4,6 @@ Known to work:
 
     > Phone tha app was developed on.
 
--   iPhone 8, by mkothe, CN
-
-    > I’m surprised it works so well!
- 
--   iPhone, by james7ca, CN, by Guydive FAGN
-
-    james7ca
-
-    > app seemed to work quite nicely... I aligned to a star the hops seemed to be mostly accurate to within about 0.5 degrees
-
-    Guydive
-
-    > works very nicely, not bulls eye but close enough
-
 -   Galaxy s10e, by Michael V,  FAGN, by zerogee CN
 
     > @Michael works nicely, very precise
@@ -36,6 +22,30 @@ Known to work:
     > All found in the eyepiece, not centered, but close. 
 
 -   Galaxy A71, private report
+
+-   iPhone 8, by mkothe, CN
+
+    > I’m surprised it works so well!
+ 
+-   iPhone, by james7ca, CN, by Guydive FAGN
+
+    james7ca
+
+    > app seemed to work quite nicely... I aligned to a star the hops seemed to be mostly accurate to within about 0.5 degrees
+
+    Guydive
+
+    > works very nicely, not bulls eye but close enough
+
+-   iPhone Xs, by  polmont, CN
+
+    >  it worked flawlessly.
+
+-   iPhone SE (2020), by redbaron12, CN
+
+    > Worked the area from Vega north to M101 Right to M3 down to M5 to Rasalgheti and over to the ring nebula. Also hit many targets inside that area. 
+    > 
+    > Every object was in the eyepiece, very close to center. Only did a handful of alignments and it worked perfectly.
 
 Didn't work:
 
