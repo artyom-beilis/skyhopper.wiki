@@ -1,4 +1,10 @@
-Known to work:
+## Disclaimer
+
+This list is compiled based on user reports. There is no guarantee of any kind of the application will work on your device even if it is listed there since the result maybe affected by too many parameters: quality of specific sensors in the device, user experience, telescope FOV etc.
+
+The list is provided as a fast glance for what users had achieved and reported with their devices.
+
+## Known to work
 
 -   Samsung Galaxy A31, by author
 
@@ -47,7 +53,7 @@ Known to work:
     > 
     > Every object was in the eyepiece, very close to center. Only did a handful of alignments and it worked perfectly.
 
-Didn't work:
+## Didn't work
 
 -   Galaxy S9, S7, by bthrel, CN
 
