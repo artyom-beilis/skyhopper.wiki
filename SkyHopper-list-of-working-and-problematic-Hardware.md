@@ -29,6 +29,14 @@ The list is provided as a fast glance for what users had achieved and reported w
 
 -   Galaxy A71, private report
 
+-   Google Pixel 3A, Android 11, rlw1138 by CN
+
+    > 10" f/5 Astro-Tech dob.
+    >
+    > I aligned on Arcturus, Vega, and Regulus a number of times and each time jumped to several of the brighter stars nearby. I even hopped directly from Vega to Regulus!
+    > **Every time**, the target was in the finder, and in the eyepiece (a 19mm 65 degree -> 1 degree FOV)
+
+
 -   iPhone 8, by mkothe, CN
 
     > I’m surprised it works so well!
