@@ -29,6 +29,10 @@ The list is provided as a fast glance for what users had achieved and reported w
 
 -   Galaxy A71, private report
 
+-   Xiaomi mi A1, private report.
+
+    > works great 
+
 -   Google Pixel 3A, Android 11, rlw1138 by CN
 
     > 10" f/5 Astro-Tech dob.
