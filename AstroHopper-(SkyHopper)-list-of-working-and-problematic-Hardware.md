@@ -33,6 +33,10 @@ The list is provided as a fast glance for what users had achieved and reported w
 
     > works great 
 
+-   Xiaomi Redmi note 8 pro, private report
+
+    > Hope from Jupiter to Saturn. Works Great.
+
 -   Google Pixel 3A, Android 11, rlw1138 by CN
 
     > 10" f/5 Astro-Tech dob.
