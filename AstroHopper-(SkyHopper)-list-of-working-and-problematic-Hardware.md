@@ -14,7 +14,7 @@ The list is provided as a fast glance for what users had achieved and reported w
 
     > @Michael works nicely, very precise
 
-    > @zerogee  Really streamlines the star hopping. 
+    > @zerogee  Really streamlines the star hopping; 2022-01-28, The App still working great after updating to Android 12.
 
 -   Samsung S8, by Zreticuli, DFFI, by dbrb, CN
 
