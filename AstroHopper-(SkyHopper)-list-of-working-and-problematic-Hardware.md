@@ -69,6 +69,10 @@ The list is provided as a fast glance for what users had achieved and reported w
     > 
     > Every object was in the eyepiece, very close to center. Only did a handful of alignments and it worked perfectly.
 
+-  iPhone 7plus, private report
+
+    > Mizrach to Andromeda - bulls eye
+
 ## Didn't work
 
 -   Galaxy S9, S7, by bthrel, CN
