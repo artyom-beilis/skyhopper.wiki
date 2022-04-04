@@ -7,5 +7,6 @@
 - Add pinch to zoom
 - Add horizon
 - Add time travel option
+- Provide better support for EQ Mounts
 
 
