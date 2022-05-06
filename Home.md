@@ -1,5 +1,8 @@
 ## AstroHopper Wish List
 
+- Allow comments in watch list to add description for each object in list
+- Show common names for DSO (M31 - Andromeda) in UI
+- Allow DSO names to be searchable - i.e. search Andromeda to get M31
 - Option to turn off star names
 - Save small UI setting upon restart
 - Show moon and sun on object list as planets
